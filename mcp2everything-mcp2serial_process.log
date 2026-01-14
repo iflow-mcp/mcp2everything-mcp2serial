@@ -1,0 +1,12 @@
+[2026-01-14 15:26:56] [INFO] 步骤2: 开始阅读代码
+[2026-01-14 15:26:56] [INFO] 项目类型: Python MCP服务端项目
+[2026-01-14 15:26:56] [INFO] 支持协议: stdio
+[2026-01-14 15:26:56] [INFO] 项目状态: 活跃，非过期项目
+[2026-01-14 15:27:29] [INFO] 步骤3.1: 修改pyproject.toml完成
+[2026-01-14 15:27:29] [INFO] 包名: iflow-mcp_mcp2everything_mcp2serial
+[2026-01-14 15:27:29] [INFO] 入口命令: iflow-mcp_mcp2everything_mcp2serial
+[2026-01-14 15:28:01] [INFO] 步骤3.3: 项目构建成功
+[2026-01-14 15:28:01] [INFO] 构建产物: iflow_mcp_mcp2everything_mcp2serial-0.1.3-py3-none-any.whl
+[2026-01-14 15:30:13] [INFO] 步骤3.4: 本地测试成功
+[2026-01-14 15:30:13] [INFO] 发现工具数量: 3
+[2026-01-14 15:30:13] [INFO] 工具列表: set_pwm, get_pico_info, led_control
